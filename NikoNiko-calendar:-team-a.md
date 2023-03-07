@@ -2,7 +2,7 @@ This is the NikoNiko calendar for team a:
 
 |  | Raúl | Borja | Juan | Edu |
 | --- | --- | --- | --- | --- |
-| Week 1  | | :sweat_smile: | :expressionless:| | A | 
+| Week 1  | | :sweat_smile: | :expressionless:| | 
 | Week 2  | | | | |
 | Week 3  | | | | |
 | Week 4  | | | | |
